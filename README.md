@@ -1,5 +1,5 @@
-# study-planner
-Python-based Dynamic Study Planner
+# 讀書手帳｜Python 第 H 組
+
 
 # 專題介紹
 
